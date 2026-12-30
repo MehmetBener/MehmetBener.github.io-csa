@@ -59,4 +59,42 @@ Class notes and projects for AP Computer Science A.
 | 2.7 | [while Loops](unit-2/2.7.md) |
 | 2.8 | [for Loops](unit-2/2.8.md) |
 | 2.9 | [Implementing Selection and Iteration Algorithms](unit-2/2.9.md) |
+| 2.10 | [Implementing String Algorithms](unit-2/2.10.md) |
+| 2.11 | [Nested Iteration](unit-2/2.11.md) |
+| 2.12 | [Informal Run-Time Analysis](unit-2/2.12.md) |
 
+### Unit 3: Class Creation
+
+| # | Topic |
+|---|-------|
+| 3.1 | [Abstraction and Program Design](unit-3/3.1.md) |
+| 3.2 | [Impact of Program Design](unit-3/3.2.md) |
+| 3.3 | [Anatomy of a Class](unit-3/3.3.md) |
+| 3.4 | [Constructors](unit-3/3.4.md) |
+| 3.5 | [Methods: How to Write Them](unit-3/3.5.md) |
+| 3.6 | [Methods: Passing and Returning References of an Object](unit-3/3.6.md) |
+| 3.7 | [Class Variables and Methods](unit-3/3.7.md) |
+| 3.8 | [Scope and Access](unit-3/3.8.md) |
+| 3.9 | [this Keyword](unit-3/3.9.md) |
+
+### Unit 4: Data Collections
+
+| # | Topic |
+|---|-------|
+| 4.1 | [Ethical and Social Issues Around Data Collection](unit-4/4.1.md) |
+| 4.2 | [Introduction to Using Data Sets](unit-4/4.2.md) |
+| 4.3 | [Array Creation and Access](unit-4/4.3.md) |
+| 4.4 | [Array Traversals](unit-4/4.4.md) |
+| 4.5 | [Implementing Array Algorithms](unit-4/4.5.md) |
+| 4.6 | [Using Text Files](unit-4/4.6.md) |
+| 4.7 | [Wrapper Classes](unit-4/4.7.md) |
+| 4.8 | [ArrayList Methods](unit-4/4.8.md) |
+| 4.9 | [ArrayList Traversals](unit-4/4.9.md) |
+| 4.10 | [Implementing ArrayList Algorithms](unit-4/4.10.md) |
+| 4.11 | [2D Array Creation and Access](unit-4/4.11.md) |
+| 4.12 | [2D Array Traversals](unit-4/4.12.md) |
+| 4.13 | [Implementing 2D Array Algorithms](unit-4/4.13.md) |
+| 4.14 | [Searching Algorithms](unit-4/4.14.md) |
+| 4.15 | [Sorting Algorithms](unit-4/4.15.md) |
+| 4.16 | [Recursion](unit-4/4.16.md) |
+| 4.17 | [Recursive Searching and Sorting](unit-4/4.17.md) |
